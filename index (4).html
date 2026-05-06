@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kylian Haddadi — Portfolio</title>
+    <meta name="description" content="Portfolio de Kylian Haddadi, étudiant en BUT Réseaux & Télécommunications, parcours Cybersécurité.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grain"></div>
+    <div class="scanline"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">[</span>KH<span class="logo-bracket">]</span>
+                <span class="logo-cursor">_</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" data-num="01">À propos</a></li>
+                <li><a href="#skills" data-num="02">Compétences</a></li>
+                <li><a href="#projects" data-num="03">Projets</a></li>
+                <li><a href="#experience" data-num="04">Expérience</a></li>
+                <li><a href="#contact" data-num="05">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="hero-grid"></div>
+
+        <div class="hero-meta">
+            <span class="meta-line">// SESSION_INIT —— 2026.04.29</span>
+            <span class="meta-line">// LOCATION: Aulnay-sous-Bois, FR</span>
+            <span class="meta-line">// STATUS: <span class="status-dot"></span>online</span>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-tag">Étudiant · BUT R&amp;T · Cybersécurité</p>
+            <h1 class="hero-name">
+                <span class="name-line">Kylian</span>
+                <span class="name-line italic">Haddadi</span>
+            </h1>
+            <p class="hero-desc">
+                Je conçois et sécurise des infrastructures réseau.<br>
+                Actuellement en deuxième année de BUT Réseaux &amp; Télécommunications,<br>
+                parcours <em>Cybersécurité</em>, à l'IUT de Villetaneuse.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    Voir les projets
+                    <span class="btn-arrow">→</span>
+                </a>
+                <a href="#contact" class="btn btn-ghost">Me contacter</a>
+            </div>
+        </div>
+
+        <div class="hero-corner top-left">
+            <span></span><span></span>
+        </div>
+        <div class="hero-corner top-right">
+            <span></span><span></span>
+        </div>
+        <div class="hero-corner bottom-left">
+            <span></span><span></span>
+        </div>
+        <div class="hero-corner bottom-right">
+            <span></span><span></span>
+        </div>
+
+        <div class="hero-scroll">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="section-header">
+            <span class="section-num">01</span>
+            <h2 class="section-title">À propos</h2>
+            <span class="section-line"></span>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="lead">
+                    Étudiant en deuxième année de BUT Réseaux &amp; Télécommunications, parcours Cybersécurité, je recherche une <strong>alternance pour l'année 2026 — 2027</strong>, en rythme <strong>3 semaines en entreprise / 2 semaines à l'école</strong>.
+                </p>
+                <p>
+                    Rigoureux, motivé et passionné par les technologies réseau et la cybersécurité, je souhaite mettre mes compétences en pratique à travers des missions professionnelles concrètes. Mon parcours allie infrastructure réseau, sécurité des systèmes, et développement.
+                </p>
+                <p>
+                    En dehors des études, je joue au football depuis plusieurs années en amateur, je voyage dès que possible, et je passe une partie de mon temps libre à m'entraîner sur des plateformes comme Root-Me.
+                </p>
+            </div>
+
+            <aside class="about-card">
+                <div class="card-header">
+                    <span class="card-dots">
+                        <span></span><span></span><span></span>
+                    </span>
+                    <span class="card-title">~/whoami</span>
+                </div>
+                <div class="card-body">
+                    <p class="card-line"><span class="key">name</span><span class="sep">:</span> Kylian Haddadi</p>
+                    <p class="card-line"><span class="key">role</span><span class="sep">:</span> Étudiant cyber</p>
+                    <p class="card-line"><span class="key">school</span><span class="sep">:</span> IUT Villetaneuse</p>
+                    <p class="card-line"><span class="key">year</span><span class="sep">:</span> BUT 2 — R&amp;T</p>
+                    <p class="card-line"><span class="key">city</span><span class="sep">:</span> Aulnay-sous-Bois</p>
+                    <p class="card-line"><span class="key">langs</span><span class="sep">:</span> FR · EN B1 · ES A2</p>
+                    <p class="card-line"><span class="key">cert</span><span class="sep">:</span> PIX, PSC niv.2</p>
+                    <p class="card-line"><span class="key">looking</span><span class="sep">:</span> alternance 3/2</p>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+        <div class="section-header">
+            <span class="section-num">02</span>
+            <h2 class="section-title">Compétences</h2>
+            <span class="section-line"></span>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-block">
+                <div class="skill-icon">⌁</div>
+                <h3 class="skill-title">Réseau &amp; Infrastructure</h3>
+                <ul class="skill-list">
+                    <li>VLAN &amp; segmentation</li>
+                    <li>DMZ &amp; routage</li>
+                    <li>DHCP, DNS, VPN</li>
+                    <li>Configuration de pare-feu</li>
+                    <li>Modèles OSI / TCP/IP</li>
+                </ul>
+            </div>
+
+            <div class="skill-block">
+                <div class="skill-icon">◇</div>
+                <h3 class="skill-title">Cybersécurité</h3>
+                <ul class="skill-list">
+                    <li>Pentesting — Metasploit, Nessus</li>
+                    <li>Reconnaissance — Nmap, Responder</li>
+                    <li>Analyse de logs (SOC)</li>
+                    <li>OpenSearch / Kibana · IDS Snort</li>
+                    <li>Supervision Zabbix · Root-Me</li>
+                </ul>
+            </div>
+
+            <div class="skill-block">
+                <div class="skill-icon">▤</div>
+                <h3 class="skill-title">Systèmes</h3>
+                <ul class="skill-list">
+                    <li>Linux / Unix — Bash</li>
+                    <li>Windows 11, macOS</li>
+                    <li>VirtualBox</li>
+                    <li>Azure, Office 365, SharePoint</li>
+                    <li>GLPI — gestion de parc</li>
+                </ul>
+            </div>
+
+            <div class="skill-block">
+                <div class="skill-icon">⌬</div>
+                <h3 class="skill-title">Développement</h3>
+                <ul class="skill-list">
+                    <li>Python — scripts, POO</li>
+                    <li>Bash scripting</li>
+                    <li>HTML / CSS — responsive</li>
+                    <li>SQL — requêtes &amp; modélisation</li>
+                    <li>Git — versioning</li>
+                </ul>
+            </div>
+
+            <div class="skill-block soft">
+                <div class="skill-icon">✦</div>
+                <h3 class="skill-title">Soft skills</h3>
+                <div class="soft-tags">
+                    <span class="tag">Organisation</span>
+                    <span class="tag">Rigueur</span>
+                    <span class="tag">Esprit d'équipe</span>
+                    <span class="tag">Adaptabilité</span>
+                    <span class="tag">Autonomie</span>
+                    <span class="tag">Résolution de problèmes</span>
+                    <span class="tag">Initiative</span>
+                    <span class="tag">Dynamisme</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+        <div class="section-header">
+            <span class="section-num">03</span>
+            <h2 class="section-title">Projets &amp; SAÉ</h2>
+            <span class="section-line"></span>
+        </div>
+
+        <div class="projects-list">
+
+            <article class="project">
+                <div class="project-num">P.01</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-type">SAÉ — Architecture réseau</span>
+                        <span class="project-year">2024 — 2025</span>
+                    </div>
+                    <h3 class="project-title">Conception d'une infrastructure réseau d'entreprise</h3>
+                    <p class="project-desc">
+                        Réalisation d'une infrastructure professionnelle incluant la segmentation du réseau en <strong>VLAN</strong> et <strong>DMZ</strong>, la mise en place d'une plateforme <strong>GLPI</strong> pour la gestion du parc, et la création d'un site vitrine accessible depuis l'extérieur, conformément au cahier des charges fourni lors de la SAÉ.
+                    </p>
+                    <ul class="project-stack">
+                        <li>VLAN</li><li>DMZ</li><li>GLPI</li><li>Pare-feu</li><li>DNS</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-num">P.02</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-type">SAÉ — Sensibilisation</span>
+                        <span class="project-year">2024 — 2025</span>
+                    </div>
+                    <h3 class="project-title">Vidéo de sensibilisation à la cybersécurité</h3>
+                    <p class="project-desc">
+                        Réalisation d'une vidéo expliquant les principaux risques cyber et les bons réflexes à adopter : créer des mots de passe robustes, identifier les liens suspects et protéger ses données personnelles. Travail de scénarisation, captation et montage.
+                    </p>
+                    <ul class="project-stack">
+                        <li>Scénarisation</li><li>Vulgarisation</li><li>Montage vidéo</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-num">P.03</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-type">SAÉ 303-CYB — Pentesting</span>
+                        <span class="project-year">2025 — 2026</span>
+                    </div>
+                    <h3 class="project-title">Découvrir le pentesting — Audit &amp; exploitation de vulnérabilités</h3>
+                    <p class="project-desc">
+                        Mise en place d'un laboratoire virtuel (<strong>Kali Linux</strong>, <strong>Metasploitable 2</strong>, <strong>Windows XP</strong>) pour simuler un test d'intrusion complet. Audit de vulnérabilités avec <strong>Nessus</strong>, puis exploitation via <strong>Metasploit</strong> de plusieurs failles critiques : VNC à mot de passe par défaut, backdoor sur port 1524, partages NFS world-readable, Apache Tomcat exposé, faille SMB <em>MS08-067</em> et empoisonnement <em>LLMNR/NBT-NS</em> avec <strong>Responder</strong>. Pour chaque faille : analyse, exploitation, preuve d'accès et solutions correctives.
+                    </p>
+                    <ul class="project-stack">
+                        <li>Kali Linux</li><li>Nessus</li><li>Metasploit</li><li>Nmap</li><li>Responder</li><li>Meterpreter</li><li>VirtualBox</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-num">P.04</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-type">SAÉ — Réponse à appel d'offres</span>
+                        <span class="project-year">2025 — 2026</span>
+                    </div>
+                    <h3 class="project-title">Modernisation du SI d'une collectivité — Réponse à appel d'offres</h3>
+                    <p class="project-desc">
+                        Conception d'une réponse complète à un appel d'offres pour la modernisation du système d'information d'une mairie : audit de l'existant, plan de virtualisation <strong>Hyper-V 2022</strong> en cluster, architecture réseau segmentée par VLAN, plan de sauvegarde <strong>Veeam</strong>, sécurité périmétrique <strong>Fortinet</strong>, PRA/PCA, planning de migration sur 8 mois, matrice RACI, analyse des risques et synthèse financière. Document professionnel répondant à un CCTP réel.
+                    </p>
+                    <ul class="project-stack">
+                        <li>Hyper-V</li><li>Active Directory</li><li>VLAN</li><li>Veeam</li><li>Fortinet</li><li>PRA/PCA</li><li>Gestion de projet</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-num">P.05</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-type">SAÉ 3.02 — Développement</span>
+                        <span class="project-year">2025 — 2026</span>
+                    </div>
+                    <h3 class="project-title">Messagerie instantanée — Application client/serveur</h3>
+                    <p class="project-desc">
+                        Développement d'une application de messagerie en temps réel basée sur une architecture <strong>client/serveur</strong>. Serveur <strong>Python</strong> multi-threadé communiquant via <strong>sockets TCP</strong>, protocole applicatif maison en <strong>JSON</strong> avec préfixe de longueur pour gérer la fragmentation. Authentification, conversations privées et discussions de groupe, persistance via <strong>SQLite</strong>, interface Web côté client servie par <strong>Flask</strong>.
+                    </p>
+                    <ul class="project-stack">
+                        <li>Python</li><li>Sockets TCP</li><li>Flask</li><li>SQLite</li><li>JSON</li><li>HTML/CSS</li><li>Multi-threading</li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+        <div class="section-header">
+            <span class="section-num">04</span>
+            <h2 class="section-title">Parcours</h2>
+            <span class="section-line"></span>
+        </div>
+
+        <div class="timeline">
+
+            <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-date">2024 — Aujourd'hui</div>
+                <div class="tl-body">
+                    <h3 class="tl-title">BUT Réseaux &amp; Télécommunications</h3>
+                    <p class="tl-place">IUT de Villetaneuse — Université Sorbonne Paris Nord</p>
+                    <p class="tl-desc">Parcours Cybersécurité · 2<sup>e</sup> année</p>
+                </div>
+            </div>
+
+            <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-date">Juillet — Août 2025</div>
+                <div class="tl-body">
+                    <h3 class="tl-title">Vendeur (CDD)</h3>
+                    <p class="tl-place">Atacadao — Aulnay-sous-Bois</p>
+                    <p class="tl-desc">Mise en rayon, manutention.</p>
+                </div>
+            </div>
+
+            <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-date">Juillet — Août 2024</div>
+                <div class="tl-body">
+                    <h3 class="tl-title">Préparateur de commande (Intérim)</h3>
+                    <p class="tl-place">Etam — Mitry-Compans</p>
+                    <p class="tl-desc">Préparation de commande, manutention.</p>
+                </div>
+            </div>
+
+            <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-date">2020 — 2023</div>
+                <div class="tl-body">
+                    <h3 class="tl-title">Baccalauréat Général</h3>
+                    <p class="tl-place">Lycée Jean-Zay — Aulnay-sous-Bois</p>
+                    <p class="tl-desc">Spécialités : Physique-Chimie · SES · Mathématiques.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="section-header">
+            <span class="section-num">05</span>
+            <h2 class="section-title">Contact</h2>
+            <span class="section-line"></span>
+        </div>
+
+        <div class="contact-content">
+            <p class="contact-lead">
+                Une opportunité d'alternance, une question, un projet ?<br>
+                <span class="contact-lead-soft">N'hésitez pas à me contacter.</span>
+            </p>
+
+            <div class="contact-cards">
+                <a href="mailto:kylianhaddadi@gmail.com" class="contact-card">
+                    <span class="cc-label">Email</span>
+                    <span class="cc-value">kylianhaddadi@gmail.com</span>
+                    <span class="cc-arrow">↗</span>
+                </a>
+                <a href="https://www.linkedin.com/in/kylian-haddadi" target="_blank" rel="noopener" class="contact-card">
+                    <span class="cc-label">LinkedIn</span>
+                    <span class="cc-value">/in/kylian-haddadi</span>
+                    <span class="cc-arrow">↗</span>
+                </a>
+                <a href="cv-kylian-haddadi.pdf" download class="contact-card">
+                    <span class="cc-label">Curriculum Vitae</span>
+                    <span class="cc-value">Télécharger le CV</span>
+                    <span class="cc-arrow">↓</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <span class="footer-mark">[KH]</span>
+                <span class="footer-meta">Kylian Haddadi · Portfolio · 2026</span>
+            </div>
+            <div class="footer-right">
+                <span class="footer-status">
+                    <span class="status-dot"></span>
+                    Ouvert à l'alternance — 2026/2027
+                </span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
